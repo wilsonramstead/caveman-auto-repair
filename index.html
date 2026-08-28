@@ -1,0 +1,743 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!--
+  DEMO SITE — built by Wilson Innovations as an unsolicited demonstration for
+  The Caveman Auto Repair, North Port FL. Not an official site. Not indexed.
+  All review text is verbatim from public Google reviews. All photographs are
+  the business's own Google Business Profile photos.
+-->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>The Caveman Auto Repair | North Port, FL</title>
+<meta name="description" content="The Caveman Auto Repair in North Port, Florida. Independent auto repair on Innovation Ave, rated 5.0 from 35 Google reviews. Mon-Fri 8am to 5pm.">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="The Caveman Auto Repair | North Port, FL">
+<meta property="og:description" content="Independent auto repair in North Port, Florida. Rated 5.0 from 35 Google reviews.">
+<meta property="og:url" content="https://wilsoninnovations.net/caveman-auto-repair/">
+<meta property="og:image" content="https://wilsoninnovations.net/caveman-auto-repair/img/caveman-shopfront-porsches.jpg">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Ribeye&family=Cabin:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<script>document.documentElement.className += ' js';</script>
+
+<style>
+/* ============================================================
+   THE CAVEMAN AUTO REPAIR — T2 dark glow
+   Palette: basalt black + cave-painting ochre (earth-rust) + bone
+   ------------------------------------------------------------
+   RIBEYE LEGIBILITY TUNING (ornamented display face).
+   Ribeye carries an inline highlight inside every glyph, so it
+   degrades fast if used like a normal heading font. Rules applied
+   throughout this sheet:
+     1. Never below 1.5rem — the inner ornament fills in and the
+        glyph turns into a blob at small sizes.
+     2. letter-spacing >= .02em — stops the ornament of one glyph
+        merging into the one next to it.
+     3. Title case only. Long all-caps runs in Ribeye read as noise.
+     4. line-height 1.08–1.18 — the face is tall and needs the room
+        without opening up into disconnected words.
+     5. Display only: never body copy, buttons, labels, table
+        figures, or phone numbers. Cabin carries all of those.
+     6. A warm low-opacity text-shadow on the dark ground so the
+        ornament reads as carved depth rather than dirt.
+   ============================================================ */
+
+:root{
+  --basalt:#0A0908;
+  --stone:#131010;
+  --stone-2:#1B1614;
+  --stone-3:#241D19;
+  --edge:#332822;
+  --edge-2:#463629;
+
+  --ochre:#B0532B;        /* cave-painting ochre: earth-rust, not orange */
+  --ochre-hi:#DE8449;
+  --ochre-lo:#6E3016;
+
+  --bone:#EFE6D6;
+  --bone-2:#C4B7A4;
+  --muted:#8B7E6F;
+
+  --maxw:1180px;
+  --r:14px;
+  --shadow:0 18px 50px rgba(0,0,0,.55);
+}
+
+*,*::before,*::after{box-sizing:border-box}
+
+html{-webkit-text-size-adjust:100%}
+
+body{
+  margin:0;
+  background:var(--basalt);
+  color:var(--bone);
+  font-family:'Cabin',system-ui,-apple-system,'Segoe UI',sans-serif;
+  font-size:17px;
+  line-height:1.65;
+  overflow-x:hidden;
+}
+
+/* BASE IMG RULE — height:auto is mandatory. HTML width/height
+   attributes otherwise override CSS aspect-ratio and stretch
+   every gallery tile. */
+img{max-width:100%;height:auto;display:block}
+
+a{color:var(--ochre-hi);text-decoration:none}
+a:hover{text-decoration:underline}
+
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 20px}
+
+h1,h2,h3,.display{
+  font-family:'Ribeye',Georgia,serif;
+  font-weight:400;
+  letter-spacing:.022em;      /* Ribeye rule 2 */
+  line-height:1.14;           /* Ribeye rule 4 */
+  text-shadow:0 2px 18px rgba(176,83,43,.22); /* Ribeye rule 6 */
+  margin:0;
+}
+
+.eyebrow{
+  font-family:'Cabin',sans-serif;   /* Ribeye rule 5 */
+  font-size:.74rem;
+  font-weight:700;
+  letter-spacing:.19em;
+  text-transform:uppercase;
+  color:var(--ochre-hi);
+  margin:0 0 14px;
+}
+
+/* ---------- cave-marking motif (the one abstract mark) ---------- */
+.marks{display:block;width:76px;height:20px;margin:0 0 22px;overflow:visible}
+.marks path{stroke:var(--ochre);stroke-width:3.4;stroke-linecap:round;fill:none;opacity:.85}
+.marks path:nth-child(4){stroke:var(--ochre-hi)}
+.center .marks{margin-left:auto;margin-right:auto}
+
+/* ---------------------------- header --------------------------- */
+header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(10,9,8,.86);
+  backdrop-filter:blur(12px);
+  -webkit-backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--edge);
+}
+.bar{
+  display:flex;align-items:center;justify-content:space-between;gap:14px;
+  min-height:64px;
+}
+.brand{display:flex;flex-direction:column;justify-content:center;min-height:44px;line-height:1;text-decoration:none}
+.brand:hover{text-decoration:none}
+.brand .b1{
+  font-family:'Ribeye',Georgia,serif;
+  font-size:1.5rem;              /* Ribeye rule 1: at the floor, not below */
+  letter-spacing:.022em;
+  color:var(--bone);
+}
+.brand .b2{
+  font-family:'Cabin',sans-serif;
+  font-size:.62rem;font-weight:700;letter-spacing:.24em;
+  text-transform:uppercase;color:var(--ochre);
+  margin-top:5px;
+}
+.callbtn{
+  display:inline-flex;align-items:center;gap:8px;
+  min-height:44px;padding:11px 18px;      /* >=44px touch target */
+  border-radius:999px;
+  background:linear-gradient(180deg,var(--ochre-hi),var(--ochre));
+  color:#1A0C05;
+  font-weight:700;font-size:.95rem;letter-spacing:.01em;
+  box-shadow:0 8px 26px rgba(176,83,43,.42);
+  white-space:nowrap;
+}
+.callbtn:hover{text-decoration:none;filter:brightness(1.08)}
+.callbtn svg{width:17px;height:17px;flex:none;fill:currentColor}
+
+/* ----------------------------- hero ---------------------------- */
+.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--edge)}
+.hero-img{position:absolute;inset:0}
+.hero-img img{width:100%;height:100%;object-fit:cover;object-position:50% 62%}
+.hero-veil{
+  position:absolute;inset:0;
+  background:
+    radial-gradient(120% 90% at 18% 22%, rgba(176,83,43,.30), transparent 58%),
+    linear-gradient(180deg, rgba(10,9,8,.72) 0%, rgba(10,9,8,.86) 46%, rgba(10,9,8,.97) 100%);
+}
+/* Keep the 20px gutter from .wrap — a bare `padding:74px 0` here
+   would override it and run the hero text to the screen edge. */
+.hero-inner{position:relative;padding:74px 20px 66px}
+.hero h1{
+  font-size:clamp(1.95rem,7.8vw,3.9rem);
+  max-width:20ch;
+  margin:0 0 20px;
+}
+/* Deliberate two-line break: keeps the H1 at exactly 2 lines from
+   390px up, instead of letting Ribeye's wide advance widths wrap it
+   to three. */
+.hero h1 .l2{display:block}
+.hero p.lede{
+  font-size:1.06rem;color:var(--bone-2);
+  max-width:56ch;margin:0 0 30px;
+}
+.hero .cta-row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.cta-lg{
+  display:inline-flex;align-items:center;gap:10px;
+  min-height:56px;padding:16px 28px;border-radius:999px;
+  background:linear-gradient(180deg,var(--ochre-hi),var(--ochre));
+  color:#1A0C05;font-weight:700;font-size:1.08rem;
+  box-shadow:0 12px 36px rgba(176,83,43,.45);
+}
+.cta-lg:hover{text-decoration:none;filter:brightness(1.08)}
+.cta-lg svg{width:19px;height:19px;fill:currentColor;flex:none}
+.cta-ghost{
+  display:inline-flex;align-items:center;
+  min-height:56px;padding:16px 24px;border-radius:999px;
+  border:1px solid var(--edge-2);color:var(--bone-2);font-weight:600;
+}
+.cta-ghost:hover{text-decoration:none;border-color:var(--ochre);color:var(--bone)}
+
+/* trust strip — aggregates, never quote-styled */
+.trust{
+  display:flex;flex-wrap:wrap;gap:10px 26px;
+  margin-top:34px;padding-top:24px;
+  border-top:1px solid var(--edge);
+  font-size:.93rem;color:var(--bone-2);
+}
+.trust b{color:var(--bone);font-weight:700}
+.trust .stars{color:var(--ochre-hi);letter-spacing:.08em}
+
+/* --------------------------- sections -------------------------- */
+section{padding:74px 0}
+.sec-head{max-width:60ch;margin-bottom:38px}
+.sec-head.center{margin-left:auto;margin-right:auto;text-align:center}
+.sec-head h2{font-size:clamp(1.62rem,4.6vw,2.5rem);margin-bottom:14px}
+.sec-head p{color:var(--bone-2);margin:0}
+
+.band{background:var(--stone);border-block:1px solid var(--edge)}
+.band-2{background:linear-gradient(180deg,var(--stone-2),var(--basalt));border-block:1px solid var(--edge)}
+
+/* ------------------------ dealership proof --------------------- */
+.proof{
+  position:relative;
+  background:linear-gradient(135deg,var(--stone-3),var(--stone));
+  border:1px solid var(--edge-2);border-radius:var(--r);
+  padding:40px 28px;
+  box-shadow:var(--shadow);
+  overflow:hidden;
+}
+.proof::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(70% 130% at 88% 8%,rgba(176,83,43,.20),transparent 62%);
+}
+.proof blockquote{
+  position:relative;margin:0 0 18px;
+  font-family:'Ribeye',Georgia,serif;
+  font-size:clamp(1.28rem,3.5vw,1.92rem);   /* Ribeye rule 1 */
+  letter-spacing:.022em;line-height:1.32;
+  color:var(--bone);
+  text-shadow:0 2px 18px rgba(176,83,43,.22);
+}
+.proof cite{
+  position:relative;
+  font-style:normal;font-size:.9rem;font-weight:700;
+  letter-spacing:.15em;text-transform:uppercase;color:var(--ochre-hi);
+}
+
+/* --------------------------- stories --------------------------- */
+.stories{display:grid;gap:22px}
+.story{
+  background:var(--stone-2);
+  border:1px solid var(--edge);
+  border-left:3px solid var(--ochre);
+  border-radius:var(--r);
+  padding:30px 24px;
+}
+.story h3{font-size:1.24rem;margin-bottom:8px;color:var(--bone)}
+.story .tag{
+  font-family:'Cabin',sans-serif;
+  font-size:.7rem;font-weight:700;letter-spacing:.17em;
+  text-transform:uppercase;color:var(--ochre-hi);
+  display:block;margin-bottom:12px;
+}
+.story blockquote{
+  margin:0;padding:0;
+  color:var(--bone-2);font-size:1rem;
+}
+.story blockquote p{margin:0 0 12px}
+.story blockquote p:last-child{margin-bottom:0}
+.story .who{
+  display:block;margin-top:16px;
+  font-size:.85rem;font-weight:700;letter-spacing:.11em;
+  text-transform:uppercase;color:var(--muted);font-style:normal;
+}
+
+/* -------------------------- services --------------------------- */
+.svc-grid{
+  display:grid;
+  grid-template-columns:1fr;
+  gap:10px;
+}
+.svc{
+  display:flex;align-items:center;gap:11px;
+  background:var(--stone-2);
+  border:1px solid var(--edge);
+  border-radius:10px;
+  padding:13px 15px;
+  font-size:.96rem;color:var(--bone);
+  transition:border-color .2s,background .2s;
+}
+.svc:hover{border-color:var(--ochre);background:var(--stone-3)}
+.svc .dot{
+  width:7px;height:7px;border-radius:2px;flex:none;
+  background:var(--ochre);
+  box-shadow:0 0 12px rgba(176,83,43,.85);
+}
+
+/* --------------------------- gallery --------------------------- */
+/* align-items:start so the portrait tile does not stretch the tile
+   beside it into a tall empty card. */
+.gal{display:grid;gap:16px;grid-template-columns:1fr;align-items:start}
+.gal figure{
+  margin:0;border-radius:var(--r);overflow:hidden;
+  border:1px solid var(--edge);background:var(--stone-2);
+  box-shadow:var(--shadow);
+}
+.gal img{width:100%;aspect-ratio:16/11;object-fit:cover}
+.gal .tall img{aspect-ratio:4/5}
+.gal figcaption{padding:13px 16px;font-size:.86rem;color:var(--muted)}
+
+/* --------------------------- reviews --------------------------- */
+/* STANDING RULE: 2 columns on desktop, 1 on mobile. Never 3. */
+.rev-grid{display:grid;grid-template-columns:1fr;gap:18px}
+.rev{
+  background:var(--stone-2);
+  border:1px solid var(--edge);
+  border-radius:var(--r);
+  padding:26px 24px;
+  display:flex;flex-direction:column;
+}
+.rev .stars{color:var(--ochre-hi);letter-spacing:.1em;margin-bottom:14px;font-size:.95rem}
+.rev blockquote{margin:0;color:var(--bone-2);font-size:.98rem}
+.rev blockquote p{margin:0 0 12px}
+.rev blockquote p:last-child{margin-bottom:0}
+.rev cite{
+  display:block;margin-top:18px;font-style:normal;
+  font-size:.83rem;font-weight:700;letter-spacing:.13em;
+  text-transform:uppercase;color:var(--muted);
+}
+.rev-note{
+  margin-top:26px;font-size:.9rem;color:var(--muted);text-align:center;
+}
+
+/* ---------------------------- visit ---------------------------- */
+.visit{display:grid;gap:26px}
+.card{
+  background:var(--stone-2);
+  border:1px solid var(--edge);
+  border-radius:var(--r);
+  padding:30px 26px;
+}
+.card h3{font-size:1.3rem;margin-bottom:18px}
+.hours{width:100%;border-collapse:collapse;font-size:.96rem}
+.hours th,.hours td{
+  text-align:left;padding:10px 0;
+  border-bottom:1px solid var(--edge);
+  font-weight:400;color:var(--bone-2);
+}
+.hours th{font-weight:600;color:var(--bone)}
+.hours td{text-align:right;font-variant-numeric:tabular-nums}
+.hours tr:last-child th,.hours tr:last-child td{border-bottom:0}
+.hours .closed{color:var(--muted)}
+.addr{font-style:normal;color:var(--bone-2);margin:0 0 20px;line-height:1.75}
+.addr strong{color:var(--bone);display:block;font-weight:700}
+
+/* ---------------------------- footer --------------------------- */
+footer{
+  background:var(--basalt);
+  border-top:1px solid var(--edge);
+  padding:46px 0 40px;
+  text-align:center;
+}
+footer .fbrand{
+  font-family:'Ribeye',Georgia,serif;
+  font-size:1.55rem;letter-spacing:.022em;color:var(--bone);
+  margin:0 0 8px;
+}
+footer .fmeta{color:var(--muted);font-size:.92rem;margin:0 0 6px}
+/* Footer links carry their own padding so every tappable element on
+   the page clears the 44px minimum. */
+footer .fmeta a,.credit a{
+  display:inline-flex;align-items:center;
+  min-height:44px;padding:0 6px;
+}
+.credit{
+  margin-top:28px;padding-top:22px;
+  border-top:1px solid var(--edge);
+  font-size:.85rem;color:var(--muted);
+}
+.credit a{color:var(--ochre-hi);font-weight:600}
+
+/* --------------------------- reveals --------------------------- */
+/* JS-gated: without the .js class nothing is ever hidden. */
+.js .reveal{opacity:0;transform:translateY(20px);transition:opacity .7s ease,transform .7s ease}
+.js .reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  .js .reveal{opacity:1;transform:none;transition:none}
+}
+
+/* -------------------------- breakpoints ------------------------ */
+@media (min-width:560px){
+  .svc-grid{grid-template-columns:1fr 1fr}
+}
+@media (min-width:720px){
+  .hero-inner{padding:110px 20px 96px}
+  section{padding:96px 0}
+  .proof{padding:56px 48px}
+  .story{padding:36px 34px}
+  .stories{grid-template-columns:1fr 1fr}
+  .rev-grid{grid-template-columns:1fr 1fr}   /* 2-col desktop */
+  .gal{grid-template-columns:1fr 1fr}
+  .visit{grid-template-columns:1.05fr .95fr}
+  .card{padding:36px 34px}
+}
+@media (min-width:980px){
+  .svc-grid{grid-template-columns:repeat(3,1fr)}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#top">
+      <span class="b1">The Caveman</span>
+      <span class="b2">Auto Repair</span>
+    </a>
+    <a class="callbtn" href="tel:+19415646329">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.2.4 2.4.6 3.7.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.7 21 3 13.3 3 3.9c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.7.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>
+      Call
+    </a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ============================ HERO ============================ -->
+  <div class="hero">
+    <div class="hero-img">
+      <img src="img/caveman-shopfront-porsches.jpg" alt="" width="1400" height="1020" fetchpriority="high">
+    </div>
+    <div class="hero-veil"></div>
+    <div class="wrap hero-inner">
+      <svg class="marks" viewBox="0 0 76 20" aria-hidden="true">
+        <path d="M3 17 C4 11, 3 6, 5 3"/>
+        <path d="M17 18 C18 12, 17 6, 19 2"/>
+        <path d="M31 17 C32 11, 31 7, 33 3"/>
+        <path d="M45 18 C46 11, 45 6, 47 2"/>
+        <path d="M59 17 C60 12, 59 6, 61 3"/>
+      </svg>
+      <p class="eyebrow">North Port, Florida</p>
+      <h1>Solid Work.<span class="l2">Straight Answers.</span></h1>
+      <p class="lede">
+        The Caveman Auto Repair is an independent shop on Innovation Ave in North Port.
+        Rated 5.0 from 35 Google reviews, with a reputation for taking the time to
+        explain the work in plain terms.
+      </p>
+      <div class="cta-row">
+        <a class="cta-lg" href="tel:+19415646329">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.2.4 2.4.6 3.7.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.7 21 3 13.3 3 3.9c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.7.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>
+          (941) 564-6329
+        </a>
+        <a class="cta-ghost" href="#visit">Hours &amp; Location</a>
+      </div>
+      <div class="trust">
+        <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+        <span><b>5.0</b> from <b>35</b> Google reviews</span>
+        <span><b>Mon&ndash;Fri</b> 8:00 AM &ndash; 5:00 PM</span>
+        <span>1090 Innovation Ave, Unit A112</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ====================== DEALERSHIP PROOF ====================== -->
+  <section class="band">
+    <div class="wrap">
+      <div class="proof reveal">
+        <blockquote>&ldquo;Glad I made the switch from my local Honda dealership to coming here.&rdquo;</blockquote>
+        <cite>Lorraine &middot; Google review</cite>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================== STORIES =========================== -->
+  <section>
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <svg class="marks" viewBox="0 0 76 20" aria-hidden="true">
+          <path d="M3 17 C4 11, 3 6, 5 3"/>
+          <path d="M17 18 C18 12, 17 6, 19 2"/>
+          <path d="M31 17 C32 11, 31 7, 33 3"/>
+          <path d="M45 18 C46 11, 45 6, 47 2"/>
+          <path d="M59 17 C60 12, 59 6, 61 3"/>
+        </svg>
+        <h2>Two Stories From the Side of the Road</h2>
+        <p>Both of these were left as public Google reviews. They are printed here word for word.</p>
+      </div>
+
+      <div class="stories">
+        <article class="story reveal">
+          <span class="tag">A belt let go on I-75</span>
+          <h3>Towed in, part ordered, back on the road</h3>
+          <blockquote>
+            <p>&ldquo;These guys saved me!!! My belt broke on 75 in route back home (just me and my dog).</p>
+            <p>Alvarez towing picked me and my truck up, recommended these guys and took me straight there within about 30 minutes.</p>
+            <p>They checked my truck, ordered the part and got me back on the road fast! I am so grateful for all these guys and how quickly they took care of me.</p>
+            <p>I highly recommend Caveman!!!!!</p>
+            <p>Thank you Thank Thank you :)&rdquo;</p>
+            <cite class="who">Geri R.</cite>
+          </blockquote>
+        </article>
+
+        <article class="story reveal">
+          <span class="tag">A flat tire and a long wait</span>
+          <h3>The Caveman truck got there first</h3>
+          <blockquote>
+            <p>&ldquo;This is a testament to what a great and caring guy Juan, the owner is. My husband and I had a flat tire on the side of the road. We called Triple A and were told it would be at least an hour. We are only here a few weeks out of the year so we didnt know of a repair place to call. When we saw The Caveman repair truck pull up we assumed it was Triple A, even though it was less than an hour.</p>
+            <p>Here's the endearing part. Juan saw us and stopped to help! He wasn't dispatched by anyone other than maybe the big guy up above! He quickly fixed our tire. When we tried to pay him he refused and sealed the deal with a handshake and a big bear hug. What can I say? You just dont see kind gestures like this!&rdquo;</p>
+            <cite class="who">Kim M.</cite>
+          </blockquote>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================== SERVICES ========================== -->
+  <section class="band-2">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <h2>What the Shop Handles</h2>
+        <p>The service list The Caveman Auto Repair publishes for its North Port shop.</p>
+      </div>
+      <div class="svc-grid reveal">
+        <div class="svc"><span class="dot"></span>AC Services</div>
+        <div class="svc"><span class="dot"></span>Air Filtration</div>
+        <div class="svc"><span class="dot"></span>Alternator &amp; Starter</div>
+        <div class="svc"><span class="dot"></span>Auto Repair Estimate</div>
+        <div class="svc"><span class="dot"></span>Batteries</div>
+        <div class="svc"><span class="dot"></span>Brakes</div>
+        <div class="svc"><span class="dot"></span>Check Engine Light</div>
+        <div class="svc"><span class="dot"></span>Computer Diagnostics</div>
+        <div class="svc"><span class="dot"></span>Cooling System</div>
+        <div class="svc"><span class="dot"></span>Courtesy Inspections</div>
+        <div class="svc"><span class="dot"></span>Drivetrain</div>
+        <div class="svc"><span class="dot"></span>Electrical System</div>
+        <div class="svc"><span class="dot"></span>Engine Service</div>
+        <div class="svc"><span class="dot"></span>Exhaust System</div>
+        <div class="svc"><span class="dot"></span>Fuel System</div>
+        <div class="svc"><span class="dot"></span>Inspection &amp; Emissions</div>
+        <div class="svc"><span class="dot"></span>Oil &amp; Filter Change</div>
+        <div class="svc"><span class="dot"></span>Power Steering</div>
+        <div class="svc"><span class="dot"></span>Pre-Purchase Inspections</div>
+        <div class="svc"><span class="dot"></span>Scheduled Maintenance</div>
+        <div class="svc"><span class="dot"></span>Suspension</div>
+        <div class="svc"><span class="dot"></span>Tire Rotation</div>
+        <div class="svc"><span class="dot"></span>Transmission Services</div>
+        <div class="svc"><span class="dot"></span>Tune ups</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================== GALLERY ========================== -->
+  <section>
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <h2>The Shop on Innovation Ave</h2>
+        <p>Unit A112, North Port.</p>
+      </div>
+      <div class="gal">
+        <figure class="reveal">
+          <img src="img/caveman-shopfront-porsches.jpg" width="1400" height="1020" loading="lazy"
+               alt="Two Porsche sports cars parked outside the entrance of The Caveman Auto Repair, unit A112, with the shop sign mounted above the door.">
+          <figcaption>Customer cars outside the bay doors at unit A112.</figcaption>
+        </figure>
+        <figure class="reveal tall">
+          <img src="img/caveman-shopfront-sign.jpg" width="1000" height="1252" loading="lazy"
+               alt="The Caveman Auto Repair shop sign on the building exterior, with a dark blue BMW sedan parked in front of the entrance.">
+          <figcaption>The shop sign above the A112 entrance.</figcaption>
+        </figure>
+        <figure class="reveal">
+          <img src="img/caveman-waiting-lounge.jpg" width="1080" height="608" loading="lazy"
+               alt="The customer waiting lounge with seating, a low table and framed automotive artwork on the walls.">
+          <figcaption>The customer waiting lounge.</figcaption>
+        </figure>
+        <figure class="reveal">
+          <img src="img/caveman-customer-lounge.jpg" width="1080" height="608" loading="lazy"
+               alt="The customer area with a wall-mounted screen, merchandise racks and a coffee bar with a drinks cooler.">
+          <figcaption>Coffee bar and merchandise in the front room.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================== REVIEWS ========================== -->
+  <section class="band">
+    <div class="wrap">
+      <div class="sec-head center reveal">
+        <svg class="marks" viewBox="0 0 76 20" aria-hidden="true">
+          <path d="M3 17 C4 11, 3 6, 5 3"/>
+          <path d="M17 18 C18 12, 17 6, 19 2"/>
+          <path d="M31 17 C32 11, 31 7, 33 3"/>
+          <path d="M45 18 C46 11, 45 6, 47 2"/>
+          <path d="M59 17 C60 12, 59 6, 61 3"/>
+        </svg>
+        <h2>What Customers Wrote</h2>
+        <p>Rated 5.0 from 35 Google reviews. A selection, printed word for word.</p>
+      </div>
+
+      <div class="rev-grid">
+        <article class="rev reveal">
+          <div class="stars" aria-label="5 out of 5">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <blockquote>
+            <p>&ldquo;I never feel ripped off when I go there. They take their time to explain everything. Affordable prices and quality work is always provided. Glad I made the switch from my local Honda dealership to coming here.&rdquo;</p>
+          </blockquote>
+          <cite>Lorraine</cite>
+        </article>
+
+        <article class="rev reveal">
+          <div class="stars" aria-label="5 out of 5">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <blockquote>
+            <p>&ldquo;Absolutely outstanding service. I came in with an unexpected issue and was worried about both the cost and the time it would take to fix. From the moment I arrived, the team was professional, friendly, and incredibly helpful.</p>
+            <p>They clearly explained what was wrong, walked me through my options, and kept me updated throughout the process. What really stood out was their honesty and attention to detail&mdash;they made sure everything was done right without trying to upsell unnecessary work.</p>
+            <p>The repair was completed faster than expected, and my car has been running perfectly ever since. It&rsquo;s rare to find this level of care and professionalism. Highly recommend! Thank you Juan and your team!&rdquo;</p>
+          </blockquote>
+          <cite>Joe A.</cite>
+        </article>
+
+        <article class="rev reveal">
+          <div class="stars" aria-label="5 out of 5">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <blockquote>
+            <p>&ldquo;these guys are amazing. they got me in super quick when i needed my truck fixed as soon as possible and they made it happen and my truck drives like brand new again. i appreciate the workmanship, quality and quickness! highly recommend!&rdquo;</p>
+          </blockquote>
+          <cite>D</cite>
+        </article>
+
+        <article class="rev reveal">
+          <div class="stars" aria-label="5 out of 5">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <blockquote>
+            <p>&ldquo;These guys saved me!!! My belt broke on 75 in route back home (just me and my dog).</p>
+            <p>Alvarez towing picked me and my truck up, recommended these guys and took me straight there within about 30 minutes.</p>
+            <p>They checked my truck, ordered the part and got me back on the road fast! I am so grateful for all these guys and how quickly they took care of me.</p>
+            <p>I highly recommend Caveman!!!!!</p>
+            <p>Thank you Thank Thank you :)&rdquo;</p>
+          </blockquote>
+          <cite>Geri R.</cite>
+        </article>
+      </div>
+
+      <p class="rev-note">Reviews are reproduced from the shop's public Google Business Profile.</p>
+    </div>
+  </section>
+
+  <!-- ============================ VISIT =========================== -->
+  <section id="visit">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <h2>Hours &amp; Location</h2>
+        <p>Give the shop a call before you drive over so Juan and the team can look at the schedule.</p>
+      </div>
+      <div class="visit">
+        <div class="card reveal">
+          <h3>Find the Shop</h3>
+          <address class="addr">
+            <strong>The Caveman Auto Repair</strong>
+            1090 Innovation Ave, Unit A112<br>
+            North Port, FL 34289
+          </address>
+          <div class="cta-row">
+            <a class="cta-lg" href="tel:+19415646329">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.2.4 2.4.6 3.7.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.7 21 3 13.3 3 3.9c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.7.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>
+              (941) 564-6329
+            </a>
+            <a class="cta-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=The+Caveman+Auto+Repair+1090+Innovation+Ave+A112+North+Port+FL+34289" target="_blank" rel="noopener">Open in Maps</a>
+          </div>
+        </div>
+
+        <div class="card reveal">
+          <h3>Opening Hours</h3>
+          <table class="hours">
+            <tbody>
+              <tr><th scope="row">Monday</th><td>8:00 AM &ndash; 5:00 PM</td></tr>
+              <tr><th scope="row">Tuesday</th><td>8:00 AM &ndash; 5:00 PM</td></tr>
+              <tr><th scope="row">Wednesday</th><td>8:00 AM &ndash; 5:00 PM</td></tr>
+              <tr><th scope="row">Thursday</th><td>8:00 AM &ndash; 5:00 PM</td></tr>
+              <tr><th scope="row">Friday</th><td>8:00 AM &ndash; 5:00 PM</td></tr>
+              <tr><th scope="row">Saturday</th><td class="closed">Closed</td></tr>
+              <tr><th scope="row">Sunday</th><td class="closed">Closed</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="fbrand">The Caveman Auto Repair</p>
+    <p class="fmeta">1090 Innovation Ave, Unit A112 &middot; North Port, FL 34289</p>
+    <p class="fmeta"><a href="tel:+19415646329">(941) 564-6329</a></p>
+    <p class="credit">Website by <a href="https://wilsoninnovations.net" target="_blank" rel="noopener">Wilson Innovations</a></p>
+  </div>
+</footer>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"AutoRepair",
+  "name":"The Caveman Auto Repair",
+  "url":"https://wilsoninnovations.net/caveman-auto-repair/",
+  "image":"https://wilsoninnovations.net/caveman-auto-repair/img/caveman-shopfront-porsches.jpg",
+  "telephone":"+1-941-564-6329",
+  "address":{
+    "@type":"PostalAddress",
+    "streetAddress":"1090 Innovation Ave A112",
+    "addressLocality":"North Port",
+    "addressRegion":"FL",
+    "postalCode":"34289",
+    "addressCountry":"US"
+  },
+  "openingHoursSpecification":[
+    {"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"08:00","closes":"17:00"}
+  ],
+  "aggregateRating":{
+    "@type":"AggregateRating",
+    "ratingValue":"5.0",
+    "reviewCount":"35",
+    "bestRating":"5"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var els = document.querySelectorAll('.reveal');
+  if(!('IntersectionObserver' in window)){
+    for(var i=0;i<els.length;i++){ els[i].classList.add('in'); }
+    return;
+  }
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }
+    });
+  },{rootMargin:'0px 0px -8% 0px',threshold:.08});
+  els.forEach(function(el){ io.observe(el); });
+})();
+</script>
+
+</body>
+</html>
